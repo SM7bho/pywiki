@@ -1,0 +1,4 @@
+This is a complete list of tools we develop.
+
+* Installing pywikibot
+- Command =pwb generate_user_files=
